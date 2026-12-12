@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlante della Fauna</title>
+<meta name="description" content="Atlante interattivo degli animali del mondo, con schede, foto e migrazioni su mappa 3D o piana.">
+<meta name="theme-color" content="#2f6b3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fauna">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icone/icona.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="icone/icona-192.png">
+<link rel="apple-touch-icon" href="icone/icona-180.png">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="stile.css?v=10">
+</head>
+<body>
+<div id="app">
+  <aside id="pannello" aria-label="Ricerca e filtri" data-tr-aria="Ricerca e filtri">
+    <header>
+      <button id="chiudi-pannello" type="button" aria-label="Chiudi ricerca e filtri" data-tr-aria="Chiudi ricerca e filtri">×</button>
+      <h1 data-tr="Atlante della Fauna">Atlante della Fauna</h1>
+      <p class="sotto" data-tr="Gli animali del mondo: dove vivono, come sono fatti, dove migrano">Gli animali del mondo: dove vivono, come sono fatti, dove migrano</p>
+      <div id="lingua-app" class="lingue" role="group" aria-label="Lingua dell'app" data-tr-aria="Lingua dell'app"></div>
+    </header>
+
+    <div id="parata" role="group" aria-label="Animali: toccane uno" data-tr-aria="Animali: toccane uno"></div>
+    <div class="linguette" role="tablist">
+      <button id="tab-specie" type="button" role="tab" aria-selected="true" data-tr="Animali">Animali</button>
+      <button id="tab-migrazioni" type="button" role="tab" aria-selected="false" data-tr="Migrazioni">Migrazioni</button>
+      <button id="tab-estinti" type="button" role="tab" aria-selected="false" data-tr="Estinti">Estinti</button>
+    </div>
+
+    <div id="vista-specie" class="vista-pannello">
+      <label class="cerca">
+        <span class="nascosto" data-tr="Cerca un animale in italiano, castellano, inglese, francese o latino">Cerca un animale in italiano, castellano, inglese, francese o latino</span>
+        <input id="cerca" type="search" placeholder="Cerca un animale (anche in latino)…" data-tr-ph="Cerca un animale (anche in latino)…" autocomplete="off">
+      </label>
+
+      <label class="scelta">
+        <span data-tr="Paese">Paese</span>
+        <select id="paese"><option value="">Tutti i paesi</option></select>
+      </label>
+      <p id="nota-paese" class="nota" hidden data-tr="L'elenco mostra gli animali osservati in questo paese. Sulla mappa ogni punto resta dove l'animale è più osservato nel mondo: apri una scheda per vedere tutte le sue zone.">L'elenco mostra gli animali osservati in questo paese. Sulla mappa ogni punto resta dove l'animale è più osservato nel mondo: apri una scheda per vedere tutte le sue zone.</p>
+      <label class="scelta">
+        <span data-tr="Stato">Stato</span>
+        <select id="stato"><option value="">Qualsiasi stato di conservazione</option></select>
+      </label>
+
+      <div class="due-bottoni">
+        <button id="a-caso" type="button" class="bottone-largo" data-tr="Animale a caso">Animale a caso</button>
+        <button id="azzera" type="button" class="bottone-largo chiaro" data-tr="Togli i filtri">Togli i filtri</button>
+      </div>
+
+      <section aria-label="Gruppi di animali" data-tr-aria="Gruppi di animali">
+        <h2 data-tr="Gruppi">Gruppi</h2>
+        <div id="gruppi" class="chips"></div>
+      </section>
+
+      <details id="opzioni">
+        <summary data-tr="Altre scelte">Altre scelte</summary>
+        <label class="interruttore">
+          <input id="solo-storia" type="checkbox">
+          <span data-tr="Solo gli animali nella storia dell'uomo">Solo gli animali nella storia dell'uomo</span>
+        </label>
+        <label class="interruttore">
+          <input id="solo-curati" type="checkbox">
+          <span data-tr="Solo le schede scritte per l'Atlante">Solo le schede scritte per l'Atlante</span>
+        </label>
+        <label class="interruttore">
+          <input id="solo-migratori" type="checkbox">
+          <span data-tr="Solo gli animali che migrano">Solo gli animali che migrano</span>
+        </label>
+        <label class="interruttore">
+          <input id="mostra-animaletti" type="checkbox" checked>
+          <span data-tr="Mostra le sagome degli animali">Mostra le sagome degli animali</span>
+        </label>
+        <p class="nota" data-tr="Ogni punto è un luogo dove l'animale è stato davvero osservato. Da lontano la mappa mostra i più conosciuti: avvicinando compaiono tutti.">Ogni punto è un luogo dove l'animale è stato davvero osservato. Da lontano la mappa mostra i più conosciuti: avvicinando compaiono tutti.</p>
+      </details>
+
+      <section aria-label="Elenco degli animali" data-tr-aria="Elenco degli animali" class="elenco-box">
+        <h2><span id="conta">0</span> <span id="conta-testo" data-tr="animali">animali</span></h2>
+        <ul id="elenco"></ul>
+      </section>
+    </div>
+
+    <div id="vista-estinti" class="vista-pannello" hidden>
+      <p class="nota in-alto" data-tr="Animali che non esistono più. «Dal 1500»: scomparsi in tempi storici secondo la Lista Rossa IUCN e le liste del WWF (con chi sopravvive solo in cattività). «Forse o quasi estinti»: non più visti da anni, o ridotti a pochi individui che non possono salvare la specie. «Da fossili e resti»: conosciuti da fossili, ossa o conchiglie, quasi tutti preistorici (Wikidata, controllati su GBIF). Sulla mappa: dove sono stati visti l'ultima volta o trovati i resti.">Animali che non esistono più. «Dal 1500»: scomparsi in tempi storici secondo la Lista Rossa IUCN e le liste del WWF (con chi sopravvive solo in cattività). «Forse o quasi estinti»: non più visti da anni, o ridotti a pochi individui che non possono salvare la specie. «Da fossili e resti»: conosciuti da fossili, ossa o conchiglie, quasi tutti preistorici (Wikidata, controllati su GBIF). Sulla mappa: dove sono stati visti l'ultima volta o trovati i resti.</p>
+      <div id="tipi-estinti" class="chips"></div>
+      <section aria-label="Gruppi di animali" data-tr-aria="Gruppi di animali">
+        <h2 data-tr="Gruppi">Gruppi</h2>
+        <div id="gruppi-estinti" class="chips"></div>
+      </section>
+      <section class="elenco-box" aria-label="Elenco degli animali estinti" data-tr-aria="Elenco degli animali estinti">
+        <h2><span id="conta-estinti">0</span> <span data-tr="animali estinti">animali estinti</span></h2>
+        <ul id="elenco-estinti" class="elenco"></ul>
+      </section>
+    </div>
+
+    <div id="vista-migrazioni" class="vista-pannello" hidden>
+      <p class="nota in-alto" data-tr="Premi ▶ sulla mappa per vedere gli animali muoversi mese per mese. Tocca una rotta per i dettagli.">Premi ▶ sulla mappa per vedere gli animali muoversi mese per mese. Tocca una rotta per i dettagli.</p>
+      <div id="tipi-rotta" class="chips"></div>
+      <section class="elenco-box" aria-label="Elenco delle migrazioni" data-tr-aria="Elenco delle migrazioni">
+        <h2><span id="conta-rotte">0</span> <span data-tr="migrazioni">migrazioni</span></h2>
+        <ul id="elenco-rotte" class="elenco"></ul>
+      </section>
+    </div>
+  </aside>
+
+  <main>
+    <button id="apri-pannello" type="button" aria-label="Apri o chiudi ricerca e filtri" data-tr-aria="Apri o chiudi ricerca e filtri">☰ <span data-tr="Cerca">Cerca</span></button>
+    <div id="comandi">
+      <div class="gruppo" role="group" aria-label="Forma della mappa" data-tr-aria="Forma della mappa">
+        <button id="vista-globo" type="button" aria-pressed="true" data-tr="Globo 3D">Globo 3D</button>
+        <button id="vista-piana" type="button" aria-pressed="false" data-tr="Mappa piana">Mappa piana</button>
+      </div>
+      <div class="gruppo" role="group" aria-label="Aspetto della mappa" data-tr-aria="Aspetto della mappa">
+        <button id="sfondo-sat" type="button" aria-pressed="true" data-tr="Satellite">Satellite</button>
+        <button id="sfondo-carta" type="button" aria-pressed="false" data-tr="Carta">Carta</button>
+      </div>
+      <div class="gruppo">
+        <button id="etichette" type="button" aria-pressed="true" data-tr="Nomi e confini" title="Paesi, città, confini, fiumi, laghi, monti, mari e oceani" data-tr-title="Paesi, città, confini, fiumi, laghi, monti, mari e oceani">Nomi e confini</button>
+        <button id="rilievi" type="button" aria-pressed="false" data-tr="Rilievi 3D" title="Montagne e valli in rilievo: si notano inclinando la mappa" data-tr-title="Montagne e valli in rilievo: si notano inclinando la mappa">Rilievi 3D</button>
+      </div>
+      <div class="gruppo">
+        <button id="musica" type="button" aria-pressed="false" data-tr="♪ Musica" title="Accende o spegne la musica della savana: marimba, flauto, tamburi e uccellini" data-tr-title="Accende o spegne la musica della savana: marimba, flauto, tamburi e uccellini">♪ Musica</button>
+      </div>
+    </div>
+    <div id="animali-mappa"></div>
+    <div id="mappa" role="application" aria-label="Mappa del mondo con gli animali" data-tr-aria="Mappa del mondo con gli animali"></div>
+
+    <div id="calendario" hidden>
+      <button id="gioca" type="button" aria-label="Avvia o ferma il movimento" data-tr-aria="Avvia o ferma il movimento">▶</button>
+      <div class="calendario-centro">
+        <strong id="mese-nome">Gennaio</strong>
+        <input id="mese" type="range" min="1" max="12.98" step="0.02" value="1" aria-label="Momento dell'anno" data-tr-aria="Momento dell'anno">
+        <div id="mesi-tacche" aria-hidden="true"></div>
+      </div>
+      <label class="velocita"><span data-tr="Velocità">Velocità</span>
+        <select id="velocita">
+          <option value="0.25" data-tr="Molto piano">Molto piano</option>
+          <option value="0.5" data-tr="Piano">Piano</option>
+          <option value="1" selected data-tr="Normale">Normale</option>
+          <option value="2" data-tr="Veloce">Veloce</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="legenda-oss" hidden>
+      <span class="scala" aria-hidden="true"></span>
+      <span id="legenda-oss-testo"></span>
+      <button id="togli-oss" type="button" class="bottone-testo" data-tr="Nascondi">Nascondi</button>
+    </div>
+    <p id="suggerimento" data-tr="Trascina per girare · rotella o due dita per avvicinare · tocca un punto per la scheda">Trascina per girare · rotella o due dita per avvicinare · tocca un punto per la scheda</p>
+    <p id="mappa-errore" class="avviso" hidden></p>
+    <p id="carica-errore" class="avviso" hidden></p>
+  </main>
+
+  <article id="scheda" hidden aria-live="polite">
+    <button id="chiudi" type="button" aria-label="Chiudi la scheda" data-tr-aria="Chiudi la scheda">×</button>
+    <div id="scheda-corpo"></div>
+  </article>
+
+  <div id="lente" hidden role="dialog" aria-modal="true" aria-label="Fotografia ingrandita" data-tr-aria="Fotografia ingrandita">
+    <button id="lente-chiudi" type="button" aria-label="Chiudi la fotografia" data-tr-aria="Chiudi la fotografia">×</button>
+    <button id="lente-prima" type="button" aria-label="Fotografia precedente" data-tr-aria="Fotografia precedente">‹</button>
+    <figure>
+      <img id="lente-foto" alt="">
+      <figcaption id="lente-testo"></figcaption>
+    </figure>
+    <button id="lente-dopo" type="button" aria-label="Fotografia successiva" data-tr-aria="Fotografia successiva">›</button>
+  </div>
+</div>
+
+<script src="lib/maplibre-gl.js"></script>
+<script src="lingue.js?v=10"></script>
+<script src="logica.js?v=10"></script>
+<script src="musica.js?v=10"></script>
+<script src="lib/sagome.js?v=10"></script>
+<script src="animaletti.js?v=10"></script>
+<script src="viaggi.js?v=10"></script>
+<script src="app.js?v=10"></script>
+</body>
+</html>

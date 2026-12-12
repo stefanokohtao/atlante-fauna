@@ -1,0 +1,17 @@
+{
+  "name": "Atlante della Fauna",
+  "short_name": "Fauna",
+  "description": "Gli animali del mondo: dove vivono, come sono fatti, dove migrano.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e6",
+  "theme_color": "#2f6b3a",
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone/icona-piena-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
