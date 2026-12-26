@@ -1,0 +1,316 @@
+{
+ "percorsi": [
+  {
+   "id": "paesi-catalani",
+   "ia": true,
+   "nome": {
+    "it": "Animali dei Paesi catalani",
+    "en": "Animals of the Catalan Countries",
+    "es": "Animales de los Países Catalanes",
+    "fr": "Animaux des Pays catalans",
+    "ca": "Animals dels Països Catalans"
+   },
+   "intro": {
+    "it": "Dai Pirenei al Delta dell'Ebro, fino alle Baleari: sei animali di casa.",
+    "en": "From the Pyrenees to the Ebro Delta and the Balearic Islands: six local animals.",
+    "es": "De los Pirineos al delta del Ebro y las Baleares: seis animales de casa.",
+    "fr": "Des Pyrénées au delta de l'Èbre et aux Baléares : six animaux d'ici.",
+    "ca": "Dels Pirineus al delta de l'Ebre i les Balears: sis animals de casa."
+   },
+   "tappe": [
+    {
+     "id": "Q126167",
+     "testo": {
+      "it": "Il gipeto vive sulle pareti di roccia dei Pirenei. Mangia soprattutto il midollo delle ossa: le solleva in alto e le lascia cadere sulle rocce per romperle. Le sue ali aperte misurano circa 2,6 metri.",
+      "en": "The Bearded vulture lives on the rock walls of the Pyrenees. It mainly eats bone marrow: it carries bones up high and drops them onto rocks to break them. Its open wings measure about 2.6 metres.",
+      "es": "El quebrantahuesos vive en las paredes de roca de los Pirineos. Come sobre todo la médula de los huesos: los sube muy alto y los deja caer sobre las rocas para romperlos. Sus alas abiertas miden unos 2,6 metros.",
+      "fr": "Le gypaète barbu vit sur les parois rocheuses des Pyrénées. Il mange surtout la moelle des os : il les emporte très haut et les laisse tomber sur les rochers pour les casser. Ses ailes ouvertes mesurent environ 2,6 mètres.",
+      "ca": "El trencalòs viu a les parets de roca dels Pirineus. Menja sobretot el moll dels ossos: els puja ben amunt i els deixa caure sobre les roques per trencar-los. Les seves ales obertes fan uns 2,6 metres."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Trencalòs",
+      "url": "https://ca.wikipedia.org/wiki/Trencal%C3%B2s"
+     }
+    },
+    {
+     "id": "Q179863",
+     "testo": {
+      "it": "Il fenicottero vive anche nel Delta dell'Ebro. È alto da 120 a 150 cm e si nutre in lagune poco profonde. I suoi stormi possono superare il milione di uccelli.",
+      "en": "The Greater Flamingo also lives in the Ebro Delta. It stands 120 to 150 cm tall and feeds in shallow lagoons. Its flocks can number more than a million birds.",
+      "es": "El flamenco común vive también en el delta del Ebro. Mide de 120 a 150 cm de alto y se alimenta en lagunas poco profundas. Sus bandadas pueden superar el millón de aves.",
+      "fr": "Le flamant rose vit aussi dans le delta de l'Èbre. Il mesure de 120 à 150 cm de haut et se nourrit dans des lagunes peu profondes. Ses groupes peuvent dépasser un million d'oiseaux.",
+      "ca": "El flamenc rosat viu també al delta de l'Ebre. Fa de 120 a 150 cm d'alçada i s'alimenta en llacunes poc fondes. Les seves bandades poden superar el milió d'ocells."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Flamenc rosat",
+      "url": "https://ca.wikipedia.org/wiki/Flamenc_rosat"
+     }
+    },
+    {
+     "id": "Q519583",
+     "testo": {
+      "it": "Il gabbiano corso ha il becco rosso con una banda nera e la punta gialla. Le colonie delle Baleari, delle Columbretes e dei delta dell'Ebro e del Llobregat sono insieme la metà di tutti quelli del mondo. Mangia soprattutto pesce e caccia di notte.",
+      "en": "Audouin's gull has a red bill with a black band and a yellow tip. The colonies of the Balearic Islands, the Columbretes and the Ebro and Llobregat deltas together hold half of the world's population. It mainly eats fish and hunts at night.",
+      "es": "La gaviota de Audouin tiene el pico rojo con una banda negra y la punta amarilla. Las colonias de Baleares, Columbretes y los deltas del Ebro y del Llobregat reúnen la mitad de la población mundial. Come sobre todo peces y caza de noche.",
+      "fr": "Le goéland d'Audouin a un bec rouge avec une bande noire et une pointe jaune. Les colonies des Baléares, des Columbretes et des deltas de l'Èbre et du Llobregat réunissent la moitié de la population mondiale. Il mange surtout des poissons et chasse la nuit.",
+      "ca": "La gavina corsa té el bec vermell amb una banda negra i la punta groga. Les colònies de les Balears, les Columbretes i els deltes de l'Ebre i del Llobregat són la meitat de la població mundial. Menja sobretot peix i caça de nit."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Gavina corsa",
+      "url": "https://ca.wikipedia.org/wiki/Gavina_corsa"
+     }
+    },
+    {
+     "id": "Q2516039",
+     "testo": {
+      "it": "La lucertola balearica vive solo nelle Baleari. È scomparsa da Maiorca e Minorca e oggi sopravvive a Cabrera e su tanti isolotti vicini. Depone solo due uova grandi alla volta.",
+      "en": "Lilford's wall lizard lives only in the Balearic Islands. It has vanished from Mallorca and Menorca and now survives on Cabrera and many small islets nearby. It lays only two large eggs at a time.",
+      "es": "La lagartija balear vive solo en las Baleares. Ha desaparecido de Mallorca y Menorca y hoy sobrevive en Cabrera y en muchos islotes cercanos. Pone solo dos huevos grandes cada vez.",
+      "fr": "Le lézard de Lilford ne vit qu'aux Baléares. Il a disparu de Majorque et de Minorque et survit aujourd'hui à Cabrera et sur de nombreux îlots voisins. Il ne pond que deux gros œufs à la fois.",
+      "ca": "La sargantana gimnèsica només viu a les Balears. Ha desaparegut de Mallorca i Menorca i avui sobreviu a Cabrera i a molts illots propers. Només pon dos ous grossos cada vegada."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Sargantana gimnèsica",
+      "url": "https://ca.wikipedia.org/wiki/Sargantana_gimn%C3%A8sica"
+     }
+    },
+    {
+     "id": "Q754036",
+     "testo": {
+      "it": "Il desman dei Pirenei vive nei torrenti di montagna freddi e puliti. Ha un muso lungo come una piccola proboscide e zampe posteriori palmate: è un ottimo nuotatore. Pesa solo da 50 a 80 grammi.",
+      "en": "The Pyrenean desman lives in cold, clean mountain streams. It has a long snout like a small trunk and webbed hind feet: it is an excellent swimmer. It weighs only 50 to 80 grams.",
+      "es": "El desmán ibérico vive en torrentes de montaña fríos y limpios. Tiene el hocico largo como una pequeña trompa y las patas traseras palmeadas: es un nadador excelente. Pesa solo de 50 a 80 gramos.",
+      "fr": "Le desman des Pyrénées vit dans les torrents de montagne froids et propres. Il a un museau long comme une petite trompe et des pattes arrière palmées : c'est un excellent nageur. Il ne pèse que 50 à 80 grammes.",
+      "ca": "L'almesquera viu als torrents de muntanya freds i nets. Té el musell llarg com una petita trompa i les potes del darrere palmades: és una nedadora excel·lent. Només pesa de 50 a 80 grams."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Almesquera",
+      "url": "https://ca.wikipedia.org/wiki/Almesquera"
+     }
+    },
+    {
+     "id": "Q1425484",
+     "testo": {
+      "it": "Il tritone dei Pirenei vive sui due versanti dei Pirenei, di solito fra 700 e 2.500 metri. È lungo da 10 a 15 cm e quasi metà è coda. Sul fondo dell'acqua cammina più che nuotare.",
+      "en": "The Pyrenean Brook Newt lives on both sides of the Pyrenees, usually between 700 and 2,500 metres. It is 10 to 15 cm long, and almost half of that is tail. It walks along the bottom of the water more than it swims.",
+      "es": "El tritón pirenaico vive en las dos vertientes de los Pirineos, normalmente entre 700 y 2.500 metros. Mide de 10 a 15 cm y casi la mitad es cola. Camina por el fondo del agua más de lo que nada.",
+      "fr": "L'euprocte des Pyrénées vit sur les deux versants des Pyrénées, en général entre 700 et 2 500 mètres. Il mesure de 10 à 15 cm, dont presque la moitié de queue. Au fond de l'eau, il marche plus qu'il ne nage.",
+      "ca": "El tritó pirinenc viu als dos vessants del Pirineu, normalment entre 700 i 2.500 metres. Fa de 10 a 15 cm i gairebé la meitat és cua. Pel fons de l'aigua camina més que no pas neda."
+     },
+     "fonte": {
+      "nome": "Viquipèdia: Tritó pirinenc",
+      "url": "https://ca.wikipedia.org/wiki/Trit%C3%B3_pirinenc"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grandi-migratori",
+   "ia": true,
+   "nome": {
+    "it": "Grandi migratori",
+    "en": "Great migrants",
+    "es": "Grandes migradores",
+    "fr": "Grands migrateurs",
+    "ca": "Grans migradors"
+   },
+   "intro": {
+    "it": "Sei animali che ogni anno fanno viaggi lunghissimi, in cielo, in mare e sulla terra.",
+    "en": "Six animals that make very long journeys every year, by air, by sea and on land.",
+    "es": "Seis animales que cada año hacen viajes larguísimos, por el aire, el mar y la tierra.",
+    "fr": "Six animaux qui font chaque année de très longs voyages, dans le ciel, en mer et sur terre.",
+    "ca": "Sis animals que cada any fan viatges llarguíssims, pel cel, pel mar i per terra."
+   },
+   "tappe": [
+    {
+     "id": "Q26800",
+     "testo": {
+      "it": "La sterna codalunga nidifica in estate nel Nord e sverna fino all'Antartide. In un anno può percorrere fino a 91.000 km. In tutta la vita fa circa sei volte la distanza fra la Terra e la Luna.",
+      "en": "The Arctic Tern nests in the north in summer and spends the winter as far away as Antarctica. In one year it can fly up to 91,000 km. Over its life it travels about six times the distance from the Earth to the Moon.",
+      "es": "El charrán ártico cría en verano en el norte y pasa el invierno hasta la Antártida. En un año puede recorrer hasta 91.000 km. En toda su vida hace unas seis veces la distancia entre la Tierra y la Luna.",
+      "fr": "La sterne arctique niche l'été dans le Nord et passe l'hiver jusqu'en Antarctique. En un an, elle peut parcourir jusqu'à 91 000 km. Au cours de sa vie, elle fait environ six fois la distance entre la Terre et la Lune.",
+      "ca": "El xatrac àrtic cria a l'estiu al nord i passa l'hivern fins a l'Antàrtida. En un any pot recórrer fins a 91.000 km. En tota la vida fa unes sis vegades la distància entre la Terra i la Lluna."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Sterna paradisaea",
+      "url": "https://it.wikipedia.org/wiki/Sterna_paradisaea"
+     }
+    },
+    {
+     "id": "Q132905",
+     "testo": {
+      "it": "La megattera viaggia fra le acque fredde dove mangia d'estate e quelle calde vicino all'equatore dove si riproduce. Un esemplare ha percorso fino a 8.000 km in una sola direzione. I maschi cantano canzoni che possono durare più di mezz'ora.",
+      "en": "The Humpback whale travels between the cold waters where it feeds in summer and the warm waters near the equator where it breeds. One whale travelled up to 8,000 km in one direction. Males sing songs that can last more than half an hour.",
+      "es": "La ballena jorobada viaja entre las aguas frías donde come en verano y las aguas cálidas cerca del ecuador donde se reproduce. Un ejemplar recorrió hasta 8.000 km en un solo sentido. Los machos cantan canciones que pueden durar más de media hora.",
+      "fr": "La baleine à bosse voyage entre les eaux froides où elle se nourrit l'été et les eaux chaudes près de l'équateur où elle se reproduit. Un individu a parcouru jusqu'à 8 000 km dans un seul sens. Les mâles chantent des chants qui peuvent durer plus d'une demi-heure.",
+      "ca": "La iubarta viatja entre les aigües fredes on menja a l'estiu i les aigües càlides prop de l'equador on es reprodueix. Un exemplar va recórrer fins a 8.000 km en un sol sentit. Els mascles canten cançons que poden durar més de mitja hora."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Humpback whale",
+      "url": "https://en.wikipedia.org/wiki/Humpback_whale"
+     }
+    },
+    {
+     "id": "Q328809",
+     "testo": {
+      "it": "Lo gnu comune si sposta seguendo la pioggia e l'erba fresca. Nel Serengeti ce ne sono circa 1,3 milioni. Attraversando i fiumi rischiano gli attacchi dei coccodrilli.",
+      "en": "The Blue wildebeest moves around following the rain and fresh grass. There are about 1.3 million in the Serengeti. When they cross rivers, crocodiles may attack them.",
+      "es": "El ñu común se desplaza siguiendo la lluvia y la hierba fresca. En el Serengueti hay unos 1,3 millones. Al cruzar los ríos, los cocodrilos pueden atacarlos.",
+      "fr": "Le gnou bleu se déplace en suivant la pluie et l'herbe fraîche. Il y en a environ 1,3 million dans le Serengeti. Quand ils traversent les rivières, les crocodiles peuvent les attaquer.",
+      "ca": "El nyu blau es desplaça seguint la pluja i l'herba fresca. Al Serengeti n'hi ha uns 1,3 milions. Quan travessen els rius, els cocodrils els poden atacar."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Blue wildebeest",
+      "url": "https://en.wikipedia.org/wiki/Blue_wildebeest"
+     }
+    },
+    {
+     "id": "Q25352",
+     "testo": {
+      "it": "La cicogna bianca passa l'inverno in Africa. Per arrivarci evita il Mediterraneo e passa da Gibilterra o dal Levante, perché sopra il mare non ci sono le correnti d'aria calda che la aiutano a volare. Fa nidi larghi più di un metro, anche sui tetti.",
+      "en": "The White Stork spends the winter in Africa. To get there it avoids the Mediterranean and flies over Gibraltar or the Levant, because the rising warm air that helps it fly does not form over the sea. It builds nests more than a metre wide, even on roofs.",
+      "es": "La cigüeña blanca pasa el invierno en África. Para llegar evita el Mediterráneo y pasa por Gibraltar o por el Levante, porque sobre el mar no se forman las corrientes de aire caliente que la ayudan a volar. Hace nidos de más de un metro de ancho, incluso en los tejados.",
+      "fr": "La cigogne blanche passe l'hiver en Afrique. Pour y aller, elle évite la Méditerranée et passe par Gibraltar ou par le Levant, car les courants d'air chaud qui l'aident à voler ne se forment pas au-dessus de la mer. Elle construit des nids de plus d'un mètre de large, même sur les toits.",
+      "ca": "La cigonya blanca passa l'hivern a l'Àfrica. Per arribar-hi evita la Mediterrània i passa per Gibraltar o pel Llevant, perquè sobre el mar no es formen els corrents d'aire calent que l'ajuden a volar. Fa nius de més d'un metre d'amplada, fins i tot a les teulades."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Ciconia ciconia",
+      "url": "https://it.wikipedia.org/wiki/Ciconia_ciconia"
+     }
+    },
+    {
+     "id": "Q120043",
+     "testo": {
+      "it": "La tartaruga liuto è la tartaruga più grande del mondo: può arrivare a 2,7 metri e 500 kg. Non ha un guscio duro ma una pelle simile al cuoio e mangia quasi solo meduse. Dall'Indonesia alla California nuota per circa 9.700 km.",
+      "en": "The Leatherback sea turtle is the largest turtle in the world: it can reach 2.7 metres and 500 kg. It has no hard shell, just leather-like skin, and eats almost only jellyfish. It swims about 9,700 km from Indonesia to California.",
+      "es": "La baula es la tortuga más grande del mundo: puede llegar a 2,7 metros y 500 kg. No tiene caparazón duro, sino una piel parecida al cuero, y come casi solo medusas. Desde Indonesia hasta California nada unos 9.700 km.",
+      "fr": "La tortue luth est la plus grande tortue du monde : elle peut atteindre 2,7 mètres et 500 kg. Elle n'a pas de carapace dure mais une peau qui ressemble au cuir, et elle mange presque uniquement des méduses. De l'Indonésie à la Californie, elle nage environ 9 700 km.",
+      "ca": "La tortuga llaüt és la tortuga més grossa del món: pot arribar a 2,7 metres i 500 kg. No té closca dura, sinó una pell semblant al cuir, i menja gairebé només meduses. D'Indonèsia a Califòrnia neda uns 9.700 km."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Leatherback sea turtle",
+      "url": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+     }
+    },
+    {
+     "id": "Q18864",
+     "testo": {
+      "it": "La pittima minore vola dall'Alaska alla Nuova Zelanda senza fermarsi a mangiare. Nel 2007 una femmina ha volato 11.680 km in otto giorni di fila. È il volo senza soste più lungo conosciuto fra gli uccelli.",
+      "en": "The Bar-tailed godwit flies from Alaska to New Zealand without stopping to feed. In 2007 a female flew 11,680 km in eight days non-stop. It is the longest known non-stop flight of any bird.",
+      "es": "La aguja colipinta vuela de Alaska a Nueva Zelanda sin pararse a comer. En 2007 una hembra voló 11.680 km en ocho días seguidos. Es el vuelo sin escalas más largo que se conoce entre las aves.",
+      "fr": "La barge rousse vole de l'Alaska à la Nouvelle-Zélande sans s'arrêter pour manger. En 2007, une femelle a parcouru 11 680 km en huit jours sans escale. C'est le plus long vol sans arrêt connu chez les oiseaux.",
+      "ca": "El tètol cuabarrat vola d'Alaska a Nova Zelanda sense aturar-se a menjar. El 2007 una femella va volar 11.680 km en vuit dies seguits. És el vol sense escales més llarg que es coneix entre els ocells."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Bar-tailed godwit",
+      "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "giganti-degli-oceani",
+   "ia": true,
+   "nome": {
+    "it": "Giganti degli oceani",
+    "en": "Ocean giants",
+    "es": "Gigantes de los océanos",
+    "fr": "Géants des océans",
+    "ca": "Gegants dels oceans"
+   },
+   "intro": {
+    "it": "I più grandi del mare: balene, squali e pesci da record.",
+    "en": "The biggest in the sea: whales, sharks and record-breaking fish.",
+    "es": "Los más grandes del mar: ballenas, tiburones y peces de récord.",
+    "fr": "Les plus grands de la mer : baleines, requins et poissons record.",
+    "ca": "Els més grans del mar: balenes, taurons i peixos de rècord."
+   },
+   "tappe": [
+    {
+     "id": "Q42196",
+     "testo": {
+      "it": "La balenottera azzurra è l'animale più pesante che si conosca: supera i 30 metri e pesa circa 160 tonnellate. Mangia quasi solo krill, fino a 40 milioni al giorno. Il suo cuore pesa circa 180 kg.",
+      "en": "The Blue whale is the heaviest animal known: it is over 30 metres long and weighs about 160 tonnes. It eats almost only krill, up to 40 million a day. Its heart weighs about 180 kg.",
+      "es": "La ballena azul es el animal más pesado que se conoce: supera los 30 metros y pesa unas 160 toneladas. Come casi solo kril, hasta 40 millones al día. Su corazón pesa unos 180 kg.",
+      "fr": "La baleine bleue est l'animal le plus lourd que l'on connaisse : elle dépasse 30 mètres et pèse environ 160 tonnes. Elle mange presque uniquement du krill, jusqu'à 40 millions par jour. Son cœur pèse environ 180 kg.",
+      "ca": "El rorqual blau és l'animal més pesant que es coneix: fa més de 30 metres i pesa unes 160 tones. Menja gairebé només krill, fins a 40 milions al dia. El seu cor pesa uns 180 kg."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Balaenoptera musculus",
+      "url": "https://it.wikipedia.org/wiki/Balaenoptera_musculus"
+     }
+    },
+    {
+     "id": "Q80378",
+     "testo": {
+      "it": "Lo squalo balena è il pesce più grande che esista: il più grande misurato era lungo 18,8 metri. Filtra l'acqua per mangiare plancton e piccoli pesci. È docile e non è un pericolo per le persone.",
+      "en": "The Whale shark is the largest living fish: the biggest one measured was 18.8 metres long. It filters water to eat plankton and small fish. It is gentle and not a real danger to people.",
+      "es": "El tiburón ballena es el pez más grande que existe: el mayor medido tenía 18,8 metros. Filtra el agua para comer plancton y peces pequeños. Es dócil y no es un peligro para las personas.",
+      "fr": "Le requin-baleine est le plus grand poisson vivant : le plus grand mesuré faisait 18,8 mètres. Il filtre l'eau pour manger du plancton et de petits poissons. Il est docile et ne représente pas un danger pour les humains.",
+      "ca": "El tauró balena és el peix més gran que existeix: el més gros que s'ha mesurat feia 18,8 metres. Filtra l'aigua per menjar plàncton i peixos petits. És dòcil i no és un perill per a les persones."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Rhincodon typus",
+      "url": "https://it.wikipedia.org/wiki/Rhincodon_typus"
+     }
+    },
+    {
+     "id": "Q81214",
+     "testo": {
+      "it": "Il capodoglio è il più grande dei cetacei con i denti. Ha il cervello più grande del regno animale, fino a 8 kg. Può scendere oltre i 2.000 metri per cacciare calamari, anche giganti.",
+      "en": "The Sperm whale is the largest of the toothed whales. It has the largest brain in the animal kingdom, up to 8 kg. It can dive deeper than 2,000 metres to hunt squid, even giant ones.",
+      "es": "El cachalote es el mayor de los cetáceos con dientes. Tiene el cerebro más grande del reino animal, de hasta 8 kg. Puede bajar a más de 2.000 metros para cazar calamares, incluso gigantes.",
+      "fr": "Le cachalot est le plus grand des cétacés à dents. Il a le plus gros cerveau du règne animal, jusqu'à 8 kg. Il peut descendre à plus de 2 000 mètres pour chasser des calmars, même géants.",
+      "ca": "El catxalot és el més gran dels cetacis amb dents. Té el cervell més gros del regne animal, de fins a 8 kg. Pot baixar a més de 2.000 metres per caçar calamars, fins i tot gegants."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Physeter macrocephalus",
+      "url": "https://it.wikipedia.org/wiki/Physeter_macrocephalus"
+     }
+    },
+    {
+     "id": "Q192285",
+     "testo": {
+      "it": "Il pesce luna è il pesce osseo più pesante: sono stati visti esemplari di oltre 2,3 tonnellate. Ha il corpo quasi rotondo e sembra senza coda. Dopo essere stato nelle acque fredde e profonde, sale a scaldarsi al sole.",
+      "en": "The Ocean sunfish is the heaviest bony fish: individuals of more than 2.3 tonnes have been recorded. Its body is almost round and it seems to have no tail. After time in cold deep water, it comes up to warm itself in the sun.",
+      "es": "La mola es el pez óseo más pesado: se han visto ejemplares de más de 2,3 toneladas. Tiene el cuerpo casi redondo y parece que no tenga cola. Después de estar en aguas frías y profundas, sube a calentarse al sol.",
+      "fr": "Le môle est le poisson osseux le plus lourd : on a observé des individus de plus de 2,3 tonnes. Son corps est presque rond et il semble ne pas avoir de queue. Après un séjour dans les eaux froides et profondes, il remonte se réchauffer au soleil.",
+      "ca": "El bot és el peix ossi més pesant: se n'han vist exemplars de més de 2,3 tones. Té el cos gairebé rodó i sembla que no tingui cua. Després d'estar en aigües fredes i fondes, puja a escalfar-se al sol."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Mola mola",
+      "url": "https://it.wikipedia.org/wiki/Mola_mola"
+     }
+    },
+    {
+     "id": "Q321976",
+     "testo": {
+      "it": "La manta gigante è la razza più grande del mondo: il suo corpo può essere largo fino a 7 metri. Ha il cervello più grande fra tutti i pesci. Va dai pesci pulitori della barriera corallina, che le tolgono pelle morta e parassiti.",
+      "en": "The Giant oceanic manta ray is the largest ray in the world: its body can be up to 7 metres across. It has the largest brain of any fish. It visits cleaner fish on coral reefs, which remove dead skin and parasites.",
+      "es": "La manta gigante es la raya más grande del mundo: su cuerpo puede medir hasta 7 metros de ancho. Tiene el cerebro más grande de todos los peces. Visita a los peces limpiadores del arrecife de coral, que le quitan la piel muerta y los parásitos.",
+      "fr": "La raie manta océanique est la plus grande raie du monde : son corps peut mesurer jusqu'à 7 mètres de large. Elle a le plus gros cerveau de tous les poissons. Elle rend visite aux poissons nettoyeurs du récif de corail, qui lui enlèvent la peau morte et les parasites.",
+      "ca": "La manta gegant és la rajada més gran del món: el seu cos pot fer fins a 7 metres d'amplada. Té el cervell més gros de tots els peixos. Visita els peixos netejadors de l'escull de corall, que li treuen la pell morta i els paràsits."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Giant oceanic manta ray",
+      "url": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray"
+     }
+    },
+    {
+     "id": "Q185260",
+     "testo": {
+      "it": "Lo squalo elefante è il secondo pesce più grande, dopo lo squalo balena: misura in media circa 10 metri. Nuota con la bocca spalancata e filtra il plancton. È innocuo per l'uomo e vive anche nel Mediterraneo.",
+      "en": "The Basking shark is the second-largest fish, after the whale shark: it is about 10 metres long on average. It swims with its mouth wide open and filters plankton. It is harmless to people and also lives in the Mediterranean.",
+      "es": "El peregrino es el segundo pez más grande, después del tiburón ballena: mide de media unos 10 metros. Nada con la boca muy abierta y filtra el plancton. Es inofensivo para las personas y vive también en el Mediterráneo.",
+      "fr": "Le requin pèlerin est le deuxième plus grand poisson, après le requin-baleine : il mesure en moyenne environ 10 mètres. Il nage la bouche grande ouverte et filtre le plancton. Il est inoffensif pour l'homme et vit aussi en Méditerranée.",
+      "ca": "El tauró pelegrí és el segon peix més gran, després del tauró balena: fa de mitjana uns 10 metres. Neda amb la boca ben oberta i filtra el plàncton. És inofensiu per a les persones i viu també a la Mediterrània."
+     },
+     "fonte": {
+      "nome": "Wikipedia: Cetorhinus maximus",
+      "url": "https://it.wikipedia.org/wiki/Cetorhinus_maximus"
+     }
+    }
+   ]
+  }
+ ]
+}

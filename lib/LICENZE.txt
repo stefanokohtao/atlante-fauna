@@ -1,0 +1,12 @@
+Componenti di altri autori usati dall'Atlante della Fauna (22/12/2026)
+
+- MapLibre GL JS (mappa) ............................ BSD-3-Clause · lib/LICENZA-maplibre.txt
+- mapbox-gl-rtl-text (scritte arabe ed ebraiche) ... BSD-2-Clause · lib/LICENZA-rtl-text.txt
+- maplibre-gl-complex-text, di Oliver Wipfli
+  (lettere unite di scritture indiane, birmano, khmer) MIT · lib/LICENZA-complex-text.txt
+- Caratteri Noto (glifi in lib/glifi/) ............. SIL Open Font License 1.1 · lib/glifi/LICENZA-Noto.txt
+- Carattere Chewy (titoli) .......................... Apache 2.0 · lib/caratteri/LICENZA-Chewy.txt
+- Sagome degli animali, PhyloPic ................... pubblico dominio / CC0 · lib/SAGOME-crediti.txt
+lib/scritture.js unisce mapbox-gl-rtl-text e maplibre-gl-complex-text (strumenti/scritture.py).
+
+Dati, foto, versi e video hanno autore e licenza indicati nell'atlante stesso, accanto a ciascuno.

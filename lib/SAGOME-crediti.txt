@@ -1,0 +1,66 @@
+Sagome da PhyloPic (https://www.phylopic.org), pubblico dominio / CC0
+aquila: Aquila chrysaetos, di Andy Wilson, https://www.phylopic.org/images/7779e472-9159-4219-8e8e-68197bb73557
+falco: Falco naumanni, di Andy Wilson, https://www.phylopic.org/images/47dc8ed9-7380-4a2a-baac-6b01ef666cfc
+sterna: Sterna hirundo, di Andy Wilson, https://www.phylopic.org/images/80d26dd5-8ad7-4917-af3a-d204f04c737a
+cicogna: Ciconia ciconia, di Andy Wilson, https://www.phylopic.org/images/2babc63a-873c-4274-a4c0-2d8d32a09d6d
+rondine: Hirundo rustica, di Andy Wilson, https://www.phylopic.org/images/26c55043-54c5-4d88-9478-1f2073fe5e71
+rondone: Apus apus, di Andy Wilson, https://www.phylopic.org/images/0ca96de2-83a1-4f3c-b20d-8b0df1dd6960
+gru: Grus grus, di Andy Wilson, https://www.phylopic.org/images/abfaf52a-6fa1-48b7-91ba-b65d369a2fe2
+berta: Puffinus puffinus, di Niamh Esmonde, https://www.phylopic.org/images/bc4a8806-14e3-454b-8580-7063a5ea76ff
+pellicano: Pelecanus erythrorhynchos, di Andy Wilson, https://www.phylopic.org/images/8dd8d933-d5b4-4e9b-b673-cfaccc3bad43
+passero: Passer domesticus, di Guillaume Dera, https://www.phylopic.org/images/a7c18cef-c5d8-4cf9-95b3-83c166ac8259
+pipistrello: Pteropus medius, di Andy Wilson, https://www.phylopic.org/images/60d01694-35b2-43a2-88b3-9640d28043b9
+farfalla: Vanessa atalanta, di Andy Wilson, https://www.phylopic.org/images/b0314d29-33aa-404b-b638-e6d3eadf506b
+monarca: Danaus plexippus, di Andy Wilson, https://www.phylopic.org/images/e2cdafc4-2e97-45e3-8799-1a965fc24d85
+libellula: Anax imperator, di Guillaume Dera, https://www.phylopic.org/images/2ef6d810-dc60-4dd2-aaba-bc0313c66ff6
+tartaruga: Chelonia mydas, di Danny Anduza, https://www.phylopic.org/images/6cebfd77-1ad5-449f-8440-c6f9f18f41d8
+caretta: Caretta caretta, di Danny Anduza, https://www.phylopic.org/images/72d7055f-8f18-4efb-a597-1ea554dbbf49
+liuto: Dermochelys coriacea, di Danny Anduza, https://www.phylopic.org/images/574846f0-48ac-4e37-ae0b-dbe00d37f21e
+megattera: Balaenoptera novaeangliae, di Guillaume Dera, https://www.phylopic.org/images/012afb33-55c3-4fc6-9ae3-3a91fda32fd5
+squalo: Carcharodon carcharias, di Guillaume Dera, https://www.phylopic.org/images/00f208a3-887d-4ae8-838c-2124f53b9fc1
+squalobalena: Rhincodon typus, di Guillaume Dera, https://www.phylopic.org/images/fc816f8b-005d-4414-b962-1b99ed5129fe
+manta: Mobula mobular, di David Orr, https://www.phylopic.org/images/43f5d75b-ac89-4922-9572-37cc68fcc946
+falena: Luperina testacea, di Andy Wilson, https://www.phylopic.org/images/1f102f53-ed3d-49d7-b787-99b159509f07
+leone: Panthera leo, di Margot Michaud, https://www.phylopic.org/images/76a5e7ce-53fa-46ae-af9e-fabd8b863dcf
+elefante: Loxodonta africana africana, di Steven Traver, https://www.phylopic.org/images/62398ac0-f0c3-48f8-8455-53512a05fbc4
+giraffa: Giraffa, di Steven Traver, https://www.phylopic.org/images/a0b3548c-3757-48e5-8b3f-5c42d212a4a8
+zebra: Equus zebra zebra, di Rae Smith, https://www.phylopic.org/images/e1beb953-7ca6-47d1-913a-68bba423f9a1
+caribu: Rangifer tarandus, di Ando, https://www.phylopic.org/images/e60cd072-d9ce-4d13-a79c-aa3d8086d37a
+cervo: Cervus elaphus, di Ferran Sayol, https://www.phylopic.org/images/cc03f5c2-933f-4c40-9c64-7f8727556fdb
+saiga: Saiga tatarica, di Trent Sperry, https://www.phylopic.org/images/fcb4f3e0-4bd8-416d-9466-edf91aafc77e
+gazzella: Gazella subgutturosa, di Matthew Speight, https://www.phylopic.org/images/2f9faf80-66b5-48b0-b56c-3cd5ed447096
+antilocapra: Antilocapra americana, di Margot Michaud, https://www.phylopic.org/images/7983e259-a465-4209-9a16-d470e451e5d8
+colibri: Archilochus colubris, di Andy Wilson, https://www.phylopic.org/images/618b6a9d-6aa6-4316-bf25-2a7a3f788e88
+albatro: Diomedea, di Anthony Caravaggi, https://www.phylopic.org/images/782009b8-e3e8-4cb5-a6a9-a0a06bafa50d
+balenottera: Balaenoptera musculus, di T. Michael Keesey, https://www.phylopic.org/images/6ca9f0b7-cacb-45cc-9229-1b672d55b15b
+balenagrigia: Balaenoptera robusta, di T. Michael Keesey, https://www.phylopic.org/images/34e10233-f6f6-4a1c-a45f-63038595bdfb
+balena: Balaena mysticetus mysticetus, di seung9park, https://www.phylopic.org/images/3c526436-d40d-45b2-8b43-4f9838a43622
+capodoglio: Physeter macrocephalus, di Margot Michaud, https://www.phylopic.org/images/7a808331-75b4-4b5e-8399-4d6933313cd8
+beluga: Delphinapterus leucas, di Steven Traver, https://www.phylopic.org/images/87aa96fa-43c7-42ea-b9ef-92d8ba432cc3
+martello: Sphyrna, di Christopher Kenaley, https://www.phylopic.org/images/20c3f743-cf61-4d7a-8fcb-f422f5d12557
+squalotigre: Galeocerdo cuvier, di Jimmy Bernot, https://www.phylopic.org/images/f9d9e345-5d79-4df0-b259-e7ab88e48854
+tonno: Thunnus thynnus, di Stuart Humphries, https://www.phylopic.org/images/16989401-0080-4502-828d-e85a45a262be
+salmone: Oncorhynchus nerka, di xgirouxb, https://www.phylopic.org/images/3c098bb8-4158-4777-b567-80e48049409c
+anguilla: Anguilla rostrata, di Steven Traver, https://www.phylopic.org/images/629e1135-d0c5-4f02-bb13-8cbf63e48692
+aringa: Clupea harengus, di Nathan Hermann, https://www.phylopic.org/images/381e7e19-bb44-4432-85ce-627f05d159a3
+otaria: Callorhinus ursinus, di Andy Wilson, https://www.phylopic.org/images/e85871bd-7a0d-444e-afd5-c582a184f974
+elefantemarino: Mirounga leonina, di Alexandre Vong, https://www.phylopic.org/images/c7909218-36c7-40ff-bd53-599f0f6b9ab4
+foca: Pagophilus groenlandicus, di Tracy Heath, https://www.phylopic.org/images/5e359baf-a5f7-4101-8f61-6d42beb52756
+tricheco: Odobenus rosmarus, di Margot Michaud, https://www.phylopic.org/images/d2575005-1fcb-4a86-8c83-e3bda619adf2
+imperatore: Aptenodytes forsteri, di Guillaume Dera, https://www.phylopic.org/images/f2e02022-2700-484d-a66d-b2a900030371
+adelia: Pygoscelis adeliae, di Fabian, https://www.phylopic.org/images/8bcb272d-05d9-4fa2-82ed-8c00f87d9924
+magellano: Spheniscus humboldti, di juan.jeri.vidal, https://www.phylopic.org/images/dcd56e52-c6e0-4831-824f-c65bee8875ca
+granchio: Gecarcinus quadratus, di Margot Michaud, https://www.phylopic.org/images/77ec34f1-baff-4db1-8537-d075861a0079
+aragosta: Panulirus interruptus, di Joanna Wolfe, https://www.phylopic.org/images/d96e18f2-c9d6-4b2e-914c-678ed3c72a28
+rana: Hyla versicolor, di William Booker, https://www.phylopic.org/images/c07ce7b7-5fb5-484f-83a0-567bb0795e18
+polpo: Octopus vulgaris, di Margot Michaud, https://www.phylopic.org/images/f400b519-3564-4183-b4bd-c3b922cc7c5e
+volpe: Vulpes vulpes, di Ferran Sayol, https://www.phylopic.org/images/9b3e3567-2238-40bf-ab5d-bcb6ce7b32d5
+siluro: Corydoras aeneus, di T. Michael Keesey, https://www.phylopic.org/images/ae1d3ca5-f6d9-49dd-a431-e1bea5a3bdf3
+cavalletta: Arcyptera fusca, di Pascal Abel, https://www.phylopic.org/images/99c96e5c-37d6-4215-9b26-c0ef7a81d2dd
+fenicottero: Phoenicopterus chilensis, di Shreyas Arashanapalli, https://www.phylopic.org/images/13c0e1b9-e3b2-461d-ba61-1ff8b9daee39
+scimpanze: Pan troglodytes, di Jonathan Lawley, https://www.phylopic.org/images/7133ab33-cc79-4d7c-9656-48717359abb4
+geco: Varanus komodoensis, di Steven Traver, https://www.phylopic.org/images/ce6a78bc-3ef1-4d60-ab40-113eb84c7802
+testuggine: Testudo kleinmanni, di Matthew Speight, https://www.phylopic.org/images/3a5f5f5c-ebf6-4904-b026-4e06af4b6b2e
+gufo: Aquila chrysaetos, di Anthony Caravaggi, https://www.phylopic.org/images/b2b60a18-fd7d-49b2-a15d-54a62cdcac6b
+verdesca: Prionace glauca, di Fidji Berio, https://www.phylopic.org/images/1df40b67-6182-4938-8940-6d33f0b0db27
+passerosu: Turdus merula, di Anthony Caravaggi, https://www.phylopic.org/images/ec11f62e-ed3e-49bb-bcff-4e47b281d378
